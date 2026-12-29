@@ -385,6 +385,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-new-preprint-mawam-is-now-available-on-arxiv",
           title: 'Our new preprint MAWAM is now available on arXiv.',
           description: "",
+          section: "News",},{id: "news-our-paper-look-ahead-together-act-locally-is-accepted-at-iclr-2027-and-now-available-on-arxiv",
+          title: 'Our paper Look Ahead Together, Act Locally is accepted at ICLR 2027 and...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
